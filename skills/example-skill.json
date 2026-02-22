@@ -1,0 +1,12 @@
+{
+  "id": "hello-skill",
+  "title": "Hello Skill",
+  "description": "A starter MCP skill/tool",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "name": { "type": "string", "description": "Who to greet" }
+    },
+    "required": ["name"]
+  }
+}
